@@ -28,16 +28,14 @@ const Checkout = ({ theme }) => {
   };
 
   if (isConfirmed) {
-    return <OrderConfirmation deliveryDetails={deliveryDetails} />;
+    return (
+      <OrderConfirmation deliveryDetails={deliveryDetails} theme={theme} />
+    );
   }
 
   return (
     <div className="container mx-auto px-4 md:px-8 pt-8">
-      <h2
-        className={`text-5xl font-extrabold mb-10 tracking-tight ${
-          dark ? "text-white" : "text-gray-900"
-        }`}
-      >
+      <h2 className="text-5xl font-extrabold mb-10 tracking-tight text-yellow-550">
         Finalize Order
       </h2>
 

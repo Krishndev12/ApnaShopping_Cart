@@ -22,18 +22,14 @@ const Cart = ({ theme }) => {
         </Link>
       </div>
 
-      <h2
-        className={`text-4xl font-extrabold mb-10 tracking-tight ${
-          dark ? "text-white" : "text-gray-900"
-        }`}
-      >
+      <h2 className="text-4xl font-extrabold mb-10 tracking-tight ">
         Shopping Cart ({cartCount})
       </h2>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-10">
         <div className="lg:col-span-2 space-y-4">
           {cart.map((item) => (
-            <CartItem key={item.id} item={item} />
+            <CartItem key={item.id} item={item} theme={theme} />
           ))}
         </div>
 
